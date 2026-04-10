@@ -1,4 +1,4 @@
-# 🌱 Tea Leaf Disease Detection using Deep Learning
+# 🌱 Computer Vision Based Tea Leaf Diseases Detection Using Deep Learning Techniques  
 
 Computer Vision based system for **automatic detection of tea leaf diseases** using deep learning techniques.  
 This project aims to help farmers and tea estate managers quickly identify diseases from tea leaf images.

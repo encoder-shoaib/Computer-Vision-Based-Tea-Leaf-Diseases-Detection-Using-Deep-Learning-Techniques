@@ -87,6 +87,9 @@ Performance Results:
 ---
 
 ## 🌐 Web Application
+<img width="1423" height="943" alt="image" src="https://github.com/user-attachments/assets/ed6098a5-533d-4680-9aef-482a3f3cd7a2" />
+
+
 
 The trained model is deployed in a web-based system called **TeaGuard AI**.
 
